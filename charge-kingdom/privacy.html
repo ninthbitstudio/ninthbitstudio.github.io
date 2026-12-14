@@ -1,0 +1,292 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Charge Kingdom Privacy Policy</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #221b12;
+    --ink-soft: #5a5140;
+    --paper: #fbf8f2;
+    --paper-alt: #f1ebdd;
+    --gold: #9c6c17;
+    --gold-soft: #b98a2c;
+    --rule: #ded2b4;
+    --tick-good: #3f7a4e;
+    --tick-bad: #a34632;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f3ecdd;
+      --ink-soft: #c9bc9c;
+      --paper: #16130c;
+      --paper-alt: #241e13;
+      --gold: #d9ae55;
+      --gold-soft: #c89b3c;
+      --rule: #3a311f;
+      --tick-good: #7fbb8d;
+      --tick-bad: #d98a70;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 700px; margin: 0 auto; padding: 64px 24px 96px; }
+  .mark { display: flex; align-items: center; gap: 10px; margin-bottom: 40px; }
+  .mark svg { width: 30px; height: 30px; flex-shrink: 0; }
+  .mark-text {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px; letter-spacing: 0.09em;
+    text-transform: uppercase; color: var(--ink-soft);
+  }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    line-height: 1.12; text-wrap: balance;
+    margin: 0 0 10px; color: var(--ink);
+  }
+  .subline {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px; letter-spacing: 0.06em;
+    color: var(--ink-soft); margin: 0 0 40px;
+  }
+  .subline b { color: var(--ink); font-weight: 500; }
+  .glance {
+    background: var(--paper-alt); border: 1px solid var(--rule);
+    border-radius: 4px; padding: 26px 28px; margin-bottom: 52px;
+  }
+  .glance-title {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold); margin: 0 0 16px;
+  }
+  .glance dl {
+    display: grid; grid-template-columns: 15px 1fr;
+    row-gap: 12px; column-gap: 12px; margin: 0;
+  }
+  .glance dt { grid-column: 1; padding-top: 2px; }
+  .glance dd { grid-column: 2; margin: 0; color: var(--ink); }
+  .glance dd b { font-weight: 600; }
+  .tick-good, .tick-bad {
+    display: inline-block; width: 15px; height: 15px;
+    border-radius: 50%; position: relative;
+  }
+  .tick-good { background: color-mix(in srgb, var(--tick-good) 22%, transparent); }
+  .tick-bad { background: color-mix(in srgb, var(--tick-bad) 20%, transparent); }
+  .tick-good::after, .tick-bad::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; }
+  .tick-good::after { background: var(--tick-good); }
+  .tick-bad::after { background: var(--tick-bad); }
+  section { margin-bottom: 40px; }
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 1.32rem;
+    margin: 0 0 4px; padding-top: 18px;
+    border-top: 1px solid var(--rule); color: var(--ink);
+  }
+  h2 .num {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--gold);
+    letter-spacing: 0.04em; display: block; margin-bottom: 6px;
+  }
+  h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 1.05rem;
+    margin: 22px 0 6px; color: var(--ink);
+  }
+  h3 .num {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--gold); margin-right: 6px;
+  }
+  p { margin: 0 0 14px; max-width: 62ch; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 14px; padding-left: 1.2em; max-width: 62ch; }
+  li { margin-bottom: 6px; }
+  li:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 14px; font-size: 14.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold); font-weight: 500;
+  }
+  a { color: var(--gold); text-decoration-color: color-mix(in srgb, var(--gold) 45%, transparent); text-underline-offset: 3px; }
+  a:hover { color: var(--gold-soft); }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  strong { color: var(--ink); font-weight: 600; }
+  footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--ink-soft); letter-spacing: 0.02em;
+  }
+  footer a { color: var(--ink-soft); }
+</style>
+</head>
+<body>
+<div class="page">
+
+  <div class="mark">
+    <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <rect x="4" y="4" width="24" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/>
+      <path d="M17.5 7 10 17.5h5L13.5 25 22 14h-5Z" fill="currentColor" style="color:var(--gold)"/>
+    </svg>
+    <span class="mark-text">Charge Kingdom &middot; Ninth Bit Studio</span>
+  </div>
+
+  <h1>Privacy Policy</h1>
+  <p class="subline">Effective <b>December 14, 2026</b> &nbsp;&middot;&nbsp; Applies to the Android game Charge Kingdom: Idle EV Tycoon (package <b>com.ninthbitstudio.chargekingdom</b>)</p>
+
+  <p>This Privacy Policy explains what information the game <strong>Charge Kingdom: Idle EV Tycoon</strong> (the &ldquo;Game&rdquo;) handles, why, and what choices you have.</p>
+  <p><strong>Who we are.</strong> The Game is published by <strong>Ninth Bit Studio</strong> (&ldquo;we&rdquo;, &ldquo;us&rdquo;). Contact: <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>.</p>
+
+  <div class="glance" style="margin-top:32px">
+    <p class="glance-title">At a glance</p>
+    <dl>
+      <dt><span class="tick-good" aria-hidden="true"></span></dt>
+      <dd>The Game has <b>no user accounts, no sign-in, and no servers of ours that receive your data.</b> We do not collect your name, email address, phone number, contacts, photos, files or precise location.</dd>
+
+      <dt><span class="tick-good" aria-hidden="true"></span></dt>
+      <dd>Your game progress and settings are stored <b>on your device</b>.</dd>
+
+      <dt><span class="tick-bad" aria-hidden="true"></span></dt>
+      <dd>The Game shows <b>optional rewarded ads</b> through the <b>Google Mobile Ads SDK (AdMob)</b>. This SDK sends some technical data to Google (for example your IP address and your device's advertising ID). In the European Economic Area, the United Kingdom and Switzerland, ad personalization is controlled by a consent form (Google's User Messaging Platform).</dd>
+
+      <dt><span class="tick-good" aria-hidden="true"></span></dt>
+      <dd>In-app purchases are processed by <b>Google Play</b>. We never see your payment card or payment details.</dd>
+
+      <dt><span class="tick-good" aria-hidden="true"></span></dt>
+      <dd>The Game is intended for people aged <b>13 and over</b>. It is not directed to children under 13.</dd>
+    </dl>
+  </div>
+
+  <section>
+    <h2><span class="num">02</span>Information stored on your device (not sent to us)</h2>
+    <p>The following stays in the Game's private storage on your device. We do not receive it.</p>
+    <table>
+      <thead><tr><th>Information</th><th>Why it exists</th></tr></thead>
+      <tbody>
+        <tr><td>Game progress (buildings, money, upgrades, collections, daily tasks, streaks, store items you own)</td><td>To continue your game</td></tr>
+        <tr><td>Settings (language, sound, vibration, notification choices, privacy choices)</td><td>To remember your preferences</td></tr>
+        <tr><td>The player name and company name you type in</td><td>To show them to you inside the Game; they are not shown to other players and not sent anywhere</td></tr>
+        <tr><td>A random install ID</td><td>To generate your daily tasks on your device; it is never sent to ads, analytics or any server</td></tr>
+        <tr><td>A purchase record (a one-way hash of purchase tokens, product IDs)</td><td>To keep your purchases and avoid delivering one purchase twice</td></tr>
+        <tr><td>Local integrity markers (for example whether the save file looks edited)</td><td>To detect tampering with the save file; they are not sent anywhere and do not change gameplay</td></tr>
+      </tbody>
+    </table>
+    <p><strong>Android Auto Backup.</strong> The Game allows Android's Auto Backup. If you have backup turned on in your Android settings, Android (Google) may copy this on-device data to your own Google account's backup so it can be restored on a new phone. We cannot access or read that backup. You can manage or delete it in your Google account and Android backup settings.</p>
+    <p><strong>Local notifications.</strong> If you allow notifications, the Game schedules reminders (for example when a task is ready) <strong>on your device</strong> using Android's alarm system. No push-notification service is used and no notification data leaves your device. You can switch notifications off in the Game or in Android settings. The Game may also ask Android for permission to start these reminders after a restart (the &ldquo;run at startup&rdquo; permission) and to vibrate the device (vibration setting).</p>
+  </section>
+
+  <section>
+    <h2><span class="num">03</span>Information handled by third-party components</h2>
+
+    <h3><span class="num">3.1</span>Google Mobile Ads SDK (AdMob) &ndash; rewarded ads</h3>
+    <p>The Game includes optional <strong>rewarded ads</strong> (you choose to watch an ad to receive a reward). To load and show ads, measure them and prevent fraud, the Google Mobile Ads SDK, provided by Google, automatically collects and sends to Google, according to Google's published description (<a href="https://developers.google.com/admob/android/privacy/play-data-disclosure" target="_blank" rel="noopener">Google Play data disclosure for the Google Mobile Ads SDK</a>):</p>
+    <ul>
+      <li>your device's <strong>IP address</strong>, which may be used to estimate your general location;</li>
+      <li><strong>user product interactions</strong>, such as app launches, taps and video views;</li>
+      <li><strong>diagnostic information</strong>, such as crash logs, app launch time, hang rate and energy usage;</li>
+      <li><strong>device and account identifiers</strong>, such as the Android <strong>advertising ID</strong> and app set ID (and, if applicable, other identifiers related to signed-in accounts on the device).</li>
+    </ul>
+    <p>Google receives this data for <strong>advertising, analytics and fraud prevention</strong>. It is transmitted using encryption (TLS). Google handles this data under <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a> and as described in <a href="https://policies.google.com/technologies/partner-sites" target="_blank" rel="noopener">How Google uses information from sites or apps that use its services</a>. <strong>We do not receive this data and we do not receive the identity of the people who watch ads.</strong> On supported devices, ad selection may also use interest signals provided by Android's ad-services features (for example Topics); you can control these in your Android privacy settings.</p>
+    <p>The Game does not ask you for your age or other profile information to show ads. It is not directed to children, and ad requests are not marked as child-directed.</p>
+
+    <h3><span class="num">3.2</span>Consent for ads &ndash; Google User Messaging Platform (UMP)</h3>
+    <p>In the EEA, the United Kingdom and Switzerland (and in some other regions where a consent message is required), the Game shows a consent form from Google's <strong>User Messaging Platform</strong> before it asks for ads. The form stores your consent choices on your device (in Android local storage) and may contact Google to load the form and your region's rules, which involves your IP address. If you do not consent to personalized ads, you may still see non-personalized ads, or no ads where the law requires it. Watching ads is never required to progress in the Game.</p>
+    <p>You can review or change your choice at any time under <strong>Settings &gt; Privacy &gt; Privacy options</strong> in the Game (this entry appears where a consent choice is required).</p>
+
+    <h3><span class="num">3.3</span>Google Play Billing &ndash; in-app purchases</h3>
+    <p>In-app purchases are made through <strong>Google Play</strong>. Google processes your payment, and we do <strong>not</strong> receive your name, card number or other payment details. The Play Billing Library on your device exchanges purchase information (such as product ID, order ID, purchase token and purchase state) with Google Play so that your purchase can be delivered, confirmed and restored. The Game keeps a local record of your purchases on your device (see section 2). Google's handling of payment data is described in the <a href="https://play.google.com/about/play-terms/" target="_blank" rel="noopener">Google Play Terms of Service</a> and <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Google's Privacy Policy</a>.</p>
+
+    <h3><span class="num">3.4</span>Google Play and Android</h3>
+    <p>When you install or use the Game, Google Play and Android may collect information under their own terms (for example install counts, crash and performance reports from users who share them with Google, and Play Console statistics shown to us in aggregated form). We cannot identify you from those aggregated statistics.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">04</span>What we do not do</h2>
+    <ul>
+      <li>We do not run user accounts and do not ask you to sign in.</li>
+      <li>We do not use analytics or crash-reporting services that send data off your device. (Game events used to balance and improve the Game are processed on your device only in this version.)</li>
+      <li>We do not collect precise location, contacts, messages, photos, audio, or files.</li>
+      <li>We do not sell your personal information. We do not receive personal information to sell.</li>
+      <li>We do not track you across other companies' apps, except through the ad technology described in section 3.1, which is operated by Google.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">05</span>Legal bases (EEA, UK, Switzerland)</h2>
+    <p>Where the GDPR or similar laws apply:</p>
+    <ul>
+      <li><strong>Consent</strong> (Article 6(1)(a)): for personalized advertising and for storing or reading advertising identifiers on your device, collected through the consent form in section 3.2. You can withdraw consent at any time in the Game's privacy options.</li>
+      <li><strong>Legitimate interests</strong> (Article 6(1)(f)) and, where applicable, <strong>performance of a contract</strong> (Article 6(1)(b)): for processing needed to run the Game on your device and to detect tampering with local save data.</li>
+      <li>For data that Google collects through its ad and billing services, Google decides the purposes and means under its own privacy policy and legal bases.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">06</span>Sharing and international transfers</h2>
+    <p>We do not share personal information with anyone because we do not receive it. Data that the SDKs in section 3 send goes to <strong>Google</strong> (Google LLC and its group companies), which may process it in the United States and other countries. Google uses transfer mechanisms such as standard contractual clauses where required; see Google's Privacy Policy.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">07</span>Retention</h2>
+    <ul>
+      <li>On-device data stays until you uninstall the Game, clear its storage, or delete your Auto Backup.</li>
+      <li>Data processed by Google is kept according to Google's own retention policies. We have no access to it and cannot set its retention.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2><span class="num">08</span>Your choices and rights</h2>
+    <p><strong>Choices you control directly</strong></p>
+    <ul>
+      <li><strong>Ad personalization and consent:</strong> Settings &gt; Privacy &gt; Privacy options in the Game.</li>
+      <li><strong>Advertising ID:</strong> reset or delete it in Android: <em>Settings &gt; Privacy (or Security &amp; privacy) &gt; Ads</em> (wording varies by device). If you delete it, ad requests are sent with a zeroed ID.</li>
+      <li><strong>Notifications and vibration:</strong> Game settings or Android app settings.</li>
+      <li><strong>Delete on-device data:</strong> uninstall the Game, or Android <em>Settings &gt; Apps &gt; Charge Kingdom &gt; Storage &gt; Clear storage</em>. Delete your Android backup in your Google account if you want to remove backed-up copies.</li>
+      <li><strong>Google data:</strong> manage what Google keeps about your ads activity at <a href="https://myadcenter.google.com" target="_blank" rel="noopener">myadcenter.google.com</a> and your Google Account at <a href="https://myaccount.google.com" target="_blank" rel="noopener">myaccount.google.com</a>.</li>
+    </ul>
+    <p><strong>Your rights.</strong> Depending on where you live (for example under the GDPR in the EEA, the UK GDPR, or Turkey's Law No. 6698 (KVKK)), you may have the right to access, correct, delete, restrict or object to the processing of your personal data, to withdraw consent, to data portability, and to lodge a complaint with your local data protection authority. Because we do not hold personal data about you on our servers, there is usually nothing for us to access or delete beyond what is described above; for data held by Google (ads and Play), please use Google's tools linked above or contact Google. You may still write to us at <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a> and we will reply and help route your request. We aim to respond within 30 days.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">09</span>Children</h2>
+    <p>The Game is intended for people aged <strong>13 and over</strong> and is not directed to children under 13. We do not knowingly collect personal information from children under 13. In some countries the age at which you can consent to personalized advertising or data processing by yourself is higher than 13 (for example up to 16 in some EU countries, or 14 in South Korea). If you are below that age, please ask a parent or guardian before you use the Game or accept ad personalization. If you believe a child under 13 has used the Game, contact us at <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">10</span>Security</h2>
+    <p>Network communication by the SDKs in section 3 uses encryption in transit (TLS). Your save file is stored in the Game's private app storage and is protected by Android's app sandbox; it is not additionally encrypted. No method is perfectly secure.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">11</span>Changes to this policy</h2>
+    <p>If the Game starts handling information differently (for example if we add sign-in, analytics, or another SDK), we will update this page and the effective date before the change takes effect and, where required, ask for your consent again. Please check this page from time to time.</p>
+  </section>
+
+  <section>
+    <h2><span class="num">12</span>Contact</h2>
+    <p>Ninth Bit Studio<br><a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a></p>
+    <p>This is the English version and is the authoritative text. Translations, if offered, are provided for convenience.</p>
+  </section>
+
+  <footer>
+    Charge Kingdom &mdash; Ninth Bit Studio &nbsp;&middot;&nbsp; Contact: <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>
+  </footer>
+
+</div>
+</body>
+</html>
