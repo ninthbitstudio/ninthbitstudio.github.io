@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Ranqo Privacy Policy · Gizlilik Politikası</title>
+<style>
+  :root {
+    --ink: #221b12;
+    --ink-soft: #5a5140;
+    --paper: #fbf8f2;
+    --paper-alt: #f1ebdd;
+    --gold: #9c6c17;
+    --gold-soft: #b98a2c;
+    --rule: #ded2b4;
+    --tick-good: #3f7a4e;
+    --tick-bad: #a34632;
+    color-scheme: light dark;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --ink: #f3ecdd;
+      --ink-soft: #c9bc9c;
+      --paper: #16130c;
+      --paper-alt: #241e13;
+      --gold: #d9ae55;
+      --gold-soft: #c89b3c;
+      --rule: #3a311f;
+      --tick-good: #7fbb8d;
+      --tick-bad: #d98a70;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font-family: "Public Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+  .page { max-width: 700px; margin: 0 auto; padding: 64px 24px 96px; }
+  .mark { display: flex; align-items: center; gap: 10px; margin-bottom: 40px; }
+  .mark svg { width: 30px; height: 30px; flex-shrink: 0; }
+  .mark-text {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px; letter-spacing: 0.09em;
+    text-transform: uppercase; color: var(--ink-soft);
+  }
+  h1 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600;
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    line-height: 1.12; text-wrap: balance;
+    margin: 0 0 10px; color: var(--ink);
+  }
+  .subline {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12.5px; letter-spacing: 0.06em;
+    color: var(--ink-soft); margin: 0 0 40px;
+  }
+  .subline b { color: var(--ink); font-weight: 500; }
+  .glance {
+    background: var(--paper-alt); border: 1px solid var(--rule);
+    border-radius: 4px; padding: 26px 28px; margin-bottom: 52px;
+  }
+  .glance-title {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px; letter-spacing: 0.12em;
+    text-transform: uppercase; color: var(--gold); margin: 0 0 16px;
+  }
+  .glance dl {
+    display: grid; grid-template-columns: 15px 1fr;
+    row-gap: 12px; column-gap: 12px; margin: 0;
+  }
+  .glance dt { grid-column: 1; padding-top: 2px; }
+  .glance dd { grid-column: 2; margin: 0; color: var(--ink); }
+  .glance dd b { font-weight: 600; }
+  .tick-good, .tick-bad {
+    display: inline-block; width: 15px; height: 15px;
+    border-radius: 50%; position: relative;
+  }
+  .tick-good { background: color-mix(in srgb, var(--tick-good) 22%, transparent); }
+  .tick-bad { background: color-mix(in srgb, var(--tick-bad) 20%, transparent); }
+  .tick-good::after, .tick-bad::after { content: ""; position: absolute; inset: 4px; border-radius: 50%; }
+  .tick-good::after { background: var(--tick-good); }
+  .tick-bad::after { background: var(--tick-bad); }
+  section { margin-bottom: 40px; }
+  h2 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 1.32rem;
+    margin: 0 0 4px; padding-top: 18px;
+    border-top: 1px solid var(--rule); color: var(--ink);
+  }
+  h2 .num {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--gold);
+    letter-spacing: 0.04em; display: block; margin-bottom: 6px;
+  }
+  h3 {
+    font-family: "Fraunces", Georgia, serif;
+    font-weight: 600; font-size: 1.05rem;
+    margin: 22px 0 6px; color: var(--ink);
+  }
+  h3 .num {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--gold); margin-right: 6px;
+  }
+  p { margin: 0 0 14px; max-width: 62ch; }
+  p:last-child { margin-bottom: 0; }
+  ul { margin: 0 0 14px; padding-left: 1.2em; max-width: 62ch; }
+  li { margin-bottom: 6px; }
+  li:last-child { margin-bottom: 0; }
+  table { width: 100%; border-collapse: collapse; margin: 0 0 14px; font-size: 14.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--rule); }
+  th {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 11px; letter-spacing: 0.1em;
+    text-transform: uppercase; color: var(--gold); font-weight: 500;
+  }
+  a { color: var(--gold); text-decoration-color: color-mix(in srgb, var(--gold) 45%, transparent); text-underline-offset: 3px; }
+  a:hover { color: var(--gold-soft); }
+  a:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+  strong { color: var(--ink); font-weight: 600; }
+  footer {
+    margin-top: 56px; padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 12px; color: var(--ink-soft); letter-spacing: 0.02em;
+  }
+  footer a { color: var(--ink-soft); }
+  body { overflow-wrap: break-word; }
+  .langs { display: flex; gap: 18px; margin: 0 0 32px; font-family: "IBM Plex Mono", monospace; font-size: 12.5px; letter-spacing: 0.06em; }
+  .lang + .lang { margin-top: 72px; padding-top: 48px; border-top: 3px double var(--rule); }
+  .glance ul { list-style: none; padding: 0; margin: 0; }
+  .glance li { position: relative; padding-left: 27px; margin-bottom: 12px; }
+  .glance li > span { position: absolute; left: 0; top: 5px; }
+  @media (max-width: 480px) { .page { padding-top: 32px; } .glance { padding: 20px 18px; } }
+</style>
+</head>
+<body>
+<div class="page">
+
+<div class="mark">
+  <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <rect x="4" y="4" width="24" height="24" rx="5" fill="none" stroke="currentColor" stroke-width="1.6" style="color:var(--gold)"/>
+    <path d="M14 8.5h4M14.5 8.5v5c-2.5 1.2-4 3.2-4 5.500a5.5 5.500 0 0 0 11 0c0-2.300-1.500-4.300-4-5.500v-5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="color:var(--gold)"/>
+  </svg>
+  <span class="mark-text">Ranqo &middot; Ninth Bit Studio</span>
+</div>
+<nav class="langs" aria-label="Language"><a href="#en" lang="en">English</a><a href="#tr" lang="tr">Türkçe</a></nav>
+
+<div class="lang" id="en" lang="en">
+<h1>Ranqo Privacy Policy</h1>
+<p class="subline">Effective date: December 22, 2026</p>
+<p>Ranqo (<b>com.ninthbitstudio.ranqo</b>) is a logic puzzle game published by Ninth Bit Studio ("we"). We are the data controller. Contact: <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>, <a href="https://ninthbitstudio.github.io/">https://ninthbitstudio.github.io/</a>.</p>
+<div class="glance" style="margin-top:32px">
+<p class="glance-title">Summary</p>
+<ul>
+<li><span class="tick-good" aria-hidden="true"></span>No account, no sign-in, and no server of our own.</li>
+<li><span class="tick-good" aria-hidden="true"></span>We have not added any analytics or crash reporting SDK. Google libraries used for ads and purchases send some technical data to Google.</li>
+<li><span class="tick-bad" aria-hidden="true"></span>The free version shows ads through Google AdMob, which processes some data.</li>
+<li><span class="tick-good" aria-hidden="true"></span>Ranqo is intended for adults aged 18 and over.</li>
+</ul>
+</div>
+<section>
+<h2><span class="num">01</span>Data kept on your device</h2>
+<p>Your puzzles, results, streak, duel history, exercise answers, settings, reminder preferences (including the days you were last reminded and last opened the app), ad frequency counters and purchase status are stored on your device so the game works. We do not receive this data.</p>
+</section>
+<section>
+<h2><span class="num">02</span>Android backup</h2>
+<p>If backup is enabled on your device, Android may copy your game data to your Google account or transfer it to a new device. We cannot access it. Backed-up data may be restored if you reinstall the app. You can manage this in your device's backup settings.</p>
+</section>
+<section>
+<h2><span class="num">03</span>Advertising (Google AdMob)</h2>
+<p>The app shows optional rewarded ads (for practice hints) and may show ads between matches. The Google Mobile Ads SDK collects and shares with Google:</p>
+<ul>
+  <li>IP address (which may be used to estimate your general location; the app does not ask for location permission);</li>
+  <li>device and account identifiers, such as the Android advertising ID and app set ID;</li>
+  <li>product interactions, such as app launches, taps and video views;</li>
+  <li>diagnostic information, such as crash logs, launch time, hang rate and energy use.</li>
+</ul>
+<p>The advertising library also declares the Android "basic phone state" permission, which covers technical details such as the mobile network type; it does not give access to your phone number or calls.</p>
+<p>These are used for advertising, analytics and fraud prevention. Google and its advertising partners may process them as described in <a href="https://policies.google.com/technologies/partner-sites">How Google uses information from sites or apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. The partners that may receive data are listed in the consent message where one is shown.</p>
+</section>
+<section>
+<h2><span class="num">04</span>Turkey: non-personalised ads only</h2>
+<p>If your device appears to be in Turkey, the app asks Google not to personalise ads. To decide this it reads the country of your mobile network and SIM and the region set in your system settings. This is read only on your device; the app does not store or send it. The data listed above is still processed to deliver ads.</p>
+</section>
+<section>
+<h2><span class="num">05</span>Consent and your choices</h2>
+<p>We use Google's User Messaging Platform to ask for consent or offer an opt-out where required (for example in the European Economic Area, the United Kingdom, Switzerland and certain US states). It processes technical data such as your IP address and your choices. Where the option is available, you can change your choice at any time in Settings &gt; Privacy options. You can also reset or delete your advertising ID in your Android settings. Refusing consent does not block the game, although ads and ad-based hints may be limited or unavailable.</p>
+</section>
+<section>
+<h2><span class="num">06</span>Purchases</h2>
+<p>The one-time ad-free purchase is processed by Google Play. We do not receive your card or payment details. The app checks the purchase status with Google Play on your device. As the seller we can see order records in Google Play Console (such as order ID, date, country and amount). Once you own it, the app no longer shows ads.</p>
+<p>The Google Play Billing library also sends Google technical diagnostics, such as whether billing requests succeeded, your device model, Android version, language, country, mobile network operator code and network type. This can happen even if you never buy anything.</p>
+</section>
+<section>
+<h2><span class="num">07</span>Notifications</h2>
+<p>The daily reminder is off until you turn it on. If you allow notifications, the app schedules it on your device (at most one per day). No push service is used and no data is sent for it. You can turn it off in the app or in Android settings.</p>
+</section>
+<section>
+<h2><span class="num">08</span>Fonts and sharing</h2>
+<p>The app may download fonts through Google Play services. When you share or copy a result, only the text you choose to share goes to the app you pick. If you tap an ad, a browser or Google Play may open.</p>
+</section>
+<section>
+<h2><span class="num">09</span>Legal bases (EEA/UK)</h2>
+<p>Consent for storing or accessing information on your device for advertising and for personalised ads; our legitimate interests for limited, non-personalised advertising where permitted and for fraud prevention; performance of a contract for the game and purchases; legal obligations for transaction records.</p>
+</section>
+<section>
+<h2><span class="num">10</span>Retention, transfers and security</h2>
+<p>Data on your device stays until you clear the app's storage or uninstall it (see Android backup above). Google keeps advertising and purchase data under its own policies and may process it in countries other than yours, including the United States, with safeguards described in its policies. Google states that AdMob data is encrypted in transit.</p>
+</section>
+<section>
+<h2><span class="num">11</span>Your rights</h2>
+<p>Depending on where you live (including under the GDPR, US state laws and Turkey's KVKK Article 11), you may ask to access, correct, delete or restrict your data, object to processing, receive a copy, withdraw consent, and complain to your data protection authority. Contact <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>. We do not hold your game data, so you delete it on your device (Settings &gt; Apps &gt; Ranqo &gt; Storage &gt; Clear data, and your backup if needed). For data Google holds, use Google's privacy tools.</p>
+</section>
+<section>
+<h2><span class="num">12</span>Children</h2>
+<p>Ranqo is intended for adults aged 18 and over. It is not directed to children and we do not knowingly collect children's personal data. If you believe a child has provided data, contact us.</p>
+</section>
+<section>
+<h2><span class="num">13</span>Changes</h2>
+<p>We will post changes on this page and update the date above.</p>
+</section>
+<p><a href="#tr" lang="tr">Türkçe sürüm</a></p>
+</div>
+
+<div class="lang" id="tr" lang="tr">
+<h1>Ranqo Gizlilik Politikası</h1>
+<p class="subline">Yürürlük tarihi: 22 Aralık 2026</p>
+<p>Ranqo (<b>com.ninthbitstudio.ranqo</b>), Ninth Bit Studio ("biz") tarafından yayınlanan bir mantık bulmacasıdır. Veri sorumlusu biziz. İletişim: <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a>, <a href="https://ninthbitstudio.github.io/">https://ninthbitstudio.github.io/</a>.</p>
+<div class="glance" style="margin-top:32px">
+<p class="glance-title">Özet</p>
+<ul>
+<li><span class="tick-good" aria-hidden="true"></span>Hesap, giriş ve bize ait sunucu yoktur.</li>
+<li><span class="tick-good" aria-hidden="true"></span>Analitik veya çökme raporlama SDK'sı eklemedik. Reklam ve satın alma için kullanılan Google kitaplıkları Google'a bazı teknik veriler gönderir.</li>
+<li><span class="tick-bad" aria-hidden="true"></span>Ücretsiz sürüm Google AdMob ile reklam gösterir; AdMob bazı verileri işler.</li>
+<li><span class="tick-good" aria-hidden="true"></span>Ranqo 18 yaş ve üzeri yetişkinler içindir.</li>
+</ul>
+</div>
+<section>
+<h2><span class="num">01</span>Cihazınızda tutulan veriler</h2>
+<p>Bulmacalarınız, sonuçlarınız, seriniz, düello geçmişiniz, alıştırma cevaplarınız, ayarlarınız, hatırlatma tercihleriniz (son hatırlatma ve uygulamayı son açtığınız gün dahil), reklam sıklığı sayaçları ve satın alma durumu oyunun çalışması için cihazınızda saklanır. Bu veriler bize gelmez.</p>
+</section>
+<section>
+<h2><span class="num">02</span>Android yedeklemesi</h2>
+<p>Cihazınızda yedekleme açıksa Android oyun verinizi Google hesabınıza kopyalayabilir veya yeni cihaza aktarabilir. Biz erişemeyiz. Uygulamayı yeniden kurduğunuzda yedek geri yüklenebilir. Bunu cihazınızın yedekleme ayarlarından yönetebilirsiniz.</p>
+</section>
+<section>
+<h2><span class="num">03</span>Reklam (Google AdMob)</h2>
+<p>Uygulama isteğe bağlı ödüllü reklam (antrenman ipucu) gösterir ve maçlar arasında reklam gösterebilir. Google Mobile Ads SDK şu verileri toplar ve Google ile paylaşır:</p>
+<ul>
+  <li>IP adresi (genel konumunuzu tahmin etmek için kullanılabilir; uygulama konum izni istemez);</li>
+  <li>Android reklam kimliği ve app set ID gibi cihaz ve hesap tanımlayıcıları;</li>
+  <li>uygulama açılışı, dokunma, video izleme gibi etkileşimler;</li>
+  <li>çökme günlüğü, açılış süresi, takılma oranı, enerji kullanımı gibi tanılama bilgileri.</li>
+</ul>
+<p>Reklam kitaplığı ayrıca Android'in "temel telefon durumu" iznini bildirir; bu izin mobil ağ türü gibi teknik bilgileri kapsar, telefon numaranıza veya aramalarınıza erişim vermez.</p>
+<p>Amaçlar reklam, analiz ve dolandırıcılığı önlemedir. Google ve reklam ortakları bu verileri <a href="https://policies.google.com/technologies/partner-sites">Google hizmetlerini kullanan site ve uygulamalardaki bilgilerin kullanımı</a> ve <a href="https://policies.google.com/privacy">Google Gizlilik Politikası</a> uyarınca işleyebilir. Veri alabilecek ortaklar, gösterildiği yerlerde rıza mesajında listelenir.</p>
+</section>
+<section>
+<h2><span class="num">04</span>Türkiye: yalnız kişiselleştirilmemiş reklam</h2>
+<p>Cihazınız Türkiye'de görünüyorsa uygulama Google'dan reklamları kişiselleştirmemesini ister. Bunu belirlemek için mobil ağınızın ve SIM kartınızın ülkesini ve sistem ayarlarındaki bölgeyi okur. Bu bilgi yalnız cihazınızda okunur; uygulama saklamaz ve göndermez. Reklam göstermek için yukarıda sayılan veriler yine işlenir.</p>
+</section>
+<section>
+<h2><span class="num">05</span>Rıza ve seçimleriniz</h2>
+<p>Gereken yerlerde (ör. Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre, bazı ABD eyaletleri) rıza istemek veya vazgeçme seçeneği sunmak için Google User Messaging Platform kullanılır; IP adresiniz ve tercihiniz gibi teknik veriler işlenir. Seçenek sunulan yerlerde tercihinizi Ayarlar &gt; Gizlilik seçenekleri'nden istediğiniz zaman değiştirebilirsiniz. Android ayarlarından reklam kimliğinizi sıfırlayabilir veya silebilirsiniz. Rıza vermemeniz oyunu engellemez; reklam ve reklamlı ipuçları sınırlanabilir veya kullanılamayabilir.</p>
+</section>
+<section>
+<h2><span class="num">06</span>Satın alma</h2>
+<p>Tek seferlik reklamsız satın alma Google Play tarafından işlenir. Kart veya ödeme bilgileriniz bize gelmez. Uygulama satın alma durumunu cihazınızda Google Play'den sorgular. Satıcı olarak Google Play Console'da sipariş kayıtlarını (sipariş numarası, tarih, ülke, tutar gibi) görebiliriz. Satın aldıktan sonra uygulama reklam göstermez.</p>
+<p>Google Play Billing kitaplığı ayrıca Google'a teknik tanılama verisi gönderir: satın alma isteklerinin başarılı olup olmadığı, cihaz modeliniz, Android sürümünüz, diliniz, ülkeniz, mobil operatör kodunuz ve ağ türünüz gibi. Hiç satın alma yapmasanız da bu olabilir.</p>
+</section>
+<section>
+<h2><span class="num">07</span>Bildirimler</h2>
+<p>Günlük hatırlatma siz açana kadar kapalıdır. Bildirime izin verirseniz uygulama hatırlatmayı cihazınızda planlar (günde en fazla bir). Uzak bildirim hizmeti kullanılmaz ve bunun için veri gönderilmez. Uygulamadan veya Android ayarlarından kapatabilirsiniz.</p>
+</section>
+<section>
+<h2><span class="num">08</span>Yazı tipleri ve paylaşım</h2>
+<p>Uygulama yazı tiplerini Google Play Hizmetleri üzerinden indirebilir. Sonuç paylaştığınızda veya kopyaladığınızda yalnız sizin seçtiğiniz metin seçtiğiniz uygulamaya gider. Bir reklama dokunursanız tarayıcı veya Google Play açılabilir.</p>
+</section>
+<section>
+<h2><span class="num">09</span>Hukuki sebepler</h2>
+<p>Cihazda reklam amaçlı bilgi saklama/erişim ve kişiselleştirilmiş reklam için rızanız; izin verilen yerlerde sınırlı, kişiselleştirilmemiş reklam ve dolandırıcılık önleme için meşru menfaat; oyun ve satın alma için sözleşmenin ifası; işlem kayıtları için hukuki yükümlülük. Türkiye'de KVKK madde 5 ve yurt dışına aktarım için madde 9 uygulanır.</p>
+</section>
+<section>
+<h2><span class="num">10</span>Saklama, aktarım ve güvenlik</h2>
+<p>Cihazdaki veriler uygulama verisini silene veya uygulamayı kaldırana kadar durur (yukarıdaki yedekleme notuna bakın). Google reklam ve satın alma verilerini kendi politikalarına göre saklar ve ABD dahil yurt dışında, politikalarında açıklanan güvencelerle işleyebilir. Google, AdMob verilerinin aktarımda şifrelendiğini belirtir.</p>
+</section>
+<section>
+<h2><span class="num">11</span>Haklarınız</h2>
+<p>Bulunduğunuz yere göre (GDPR, ABD eyalet yasaları ve KVKK madde 11 dahil) verinize erişme, düzeltme, silme veya kısıtlama isteme, işlemeye itiraz, kopya alma, rızayı geri çekme ve veri koruma otoritesine şikâyet haklarınız olabilir. <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a> adresine yazın. Oyun veriniz bizde bulunmadığı için cihazınızdan silersiniz (Ayarlar &gt; Uygulamalar &gt; Ranqo &gt; Depolama &gt; Verileri temizle; gerekirse yedeği de). Google'daki veriler için Google'ın gizlilik araçlarını kullanın.</p>
+</section>
+<section>
+<h2><span class="num">12</span>Çocuklar</h2>
+<p>Ranqo 18 yaş ve üzeri yetişkinler içindir. Çocuklara yönelik değildir ve bilerek çocukların kişisel verisini toplamayız. Bir çocuğun veri sağladığını düşünüyorsanız bize yazın.</p>
+</section>
+<section>
+<h2><span class="num">13</span>Değişiklikler</h2>
+<p>Değişiklikler bu sayfada yayınlanır ve tarih güncellenir.</p>
+</section>
+<p><a href="#en" lang="en">English version</a></p>
+</div>
+
+<footer>
+  Ranqo &mdash; Ninth Bit Studio &nbsp;&middot;&nbsp; <a href="mailto:ninthbitstudio@gmail.com">ninthbitstudio@gmail.com</a> &nbsp;&middot;&nbsp; <a href="https://ninthbitstudio.github.io/">ninthbitstudio.github.io</a>
+</footer>
+
+</div>
+</body>
+</html>
